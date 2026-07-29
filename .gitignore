@@ -1,0 +1,21 @@
+# Build results
+bin/
+obj/
+publish/
+out/
+
+# User-specific files
+*.user
+*.suo
+
+# Rider / VS
+.vs/
+.idea/
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
